@@ -1,0 +1,4 @@
+*.crate
+mcp*
+*.tar.gz
+*.src.rpm
